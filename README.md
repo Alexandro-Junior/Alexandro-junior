@@ -101,11 +101,12 @@ Sistema desenvolvido para gerenciamento de vendas e controle financeiro utilizan
 
 <div align="center">
 
-<a href="SEU_LINKEDIN" target="_blank">
+<a href="https://www.linkedin.com/in/alexandro-de-araujo-junior/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-7A5CFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/SEU_USUARIO" target="_blank">
+
+<a href="https://github.com/Alexandro-Junior/" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
