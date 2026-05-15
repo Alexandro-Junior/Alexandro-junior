@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" />
+<img src="./1000299301.jpg" width="100%" />
 
 # 👨‍💻 Alexandro Junior
 
